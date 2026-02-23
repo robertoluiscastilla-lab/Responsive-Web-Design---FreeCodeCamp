@@ -9,7 +9,7 @@ The form collects user information through different input types while following
 
 ---
 
-## 🛠 Technologies Used
+##  Technologies Used
 
 - HTML5
 - Semantic HTML Elements
@@ -18,7 +18,7 @@ The form collects user information through different input types while following
 
 ---
 
-## 📚 What I Practiced
+##  What I Practiced
 
 - Structuring a form correctly using `<form>`
 - Linking `<label>` elements properly with inputs
@@ -30,7 +30,7 @@ The form collects user information through different input types while following
 
 ---
 
-## 🧠 Key Concepts Applied
+##  Key Concepts Applied
 
 - Semantic HTML
 - Accessibility standards
@@ -41,7 +41,7 @@ The form collects user information through different input types while following
 
 ---
 
-## 🎯 Project Requirements
+##  Project Requirements
 
 The form includes:
 
@@ -56,7 +56,7 @@ The form includes:
 
 ---
 
-## 📈 Future Improvements
+##  Future Improvements
 
 - Add custom CSS styling
 - Improve visual hierarchy
