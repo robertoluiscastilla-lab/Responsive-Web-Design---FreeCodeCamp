@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+  <body>
+
+<center>
+<h1 id="title">Title</h1>
+<p id="description">This is the survey form that free code camp want me to do.</p>
+</center>
+
+<form id="survey-form">
+
+<fieldset>
+<legend>Personal Information</legend>
+<label id="name-label" for="survey-form">Enter your name</label>
+<input required id="name" type="text" placeholder="Jhon Doe">
+<label id="email-label" for="email">Enter your email</label>
+<input required id="email" type="email" placeholder="jhonDoe@example.com">
+<label id="number-label" for="number">Enter your age</label>
+<input type="number" id="number" min="18" max="100" placeholder="33">
+</fieldset>
+
+<fieldset>
+<legend>Let's talk about yout mood</legend>
+<label for="dropdown">How are you ?</label>
+  <select name="mood" id="dropdown">
+      <option value="great">I'm great</option>
+      <option selected value="fine">I'm fine</option>
+      <option value="sad">I'm sad</option>
+  </select><br>
+
+<br><label>Have you been depresed this last 2 years?</label>
+
+<br><label for="yes">Yes</label><input type="radio" value="yes" id="yes" name="depre">
+<label for="no">No</label><input type="radio" value="no" id="no" name="depre"><br>
+
+<br><label for="checkboxes">Select every option that match with your mood for the last year</label>
+
+<br><input type="checkbox" id="happy" value="happy" name="checks"><label for="happy">Happy</label>
+<input type="checkbox" id="sad" value="sad" name="checks"><label for="sad">Sad</label>
+<input type="checkbox" id="angry" value="angry" name="checks"><label for="angry">Angry</label>
+<input type="checkbox" id="alone" value="alone" name="checks"><label for="alone">Alone</label>
+</fieldset>
+
+<fieldset>
+<legend>Additional comments</legend>
+<textarea rows="10" cols="30" name="comments" id="comments" value="comments"></textarea>
+</fieldset>
+
+<button type="submit" id="submit">Submit</button>
+</form>
+
+  </body>
+</html>
